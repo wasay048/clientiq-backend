@@ -6,6 +6,10 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Environment variables
+.env
+.env.test
+.env
+.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -100,6 +104,7 @@ logs
 *.sqlite
 
 # IDE
+.vscode/
 .idea/
 *.swp
 *.swo
@@ -131,4 +136,3 @@ coverage/
 # MongoDB dumps
 *.bson
 dumps/
-config.bat
